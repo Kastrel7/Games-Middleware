@@ -35,7 +35,6 @@ public class RobotController : NetworkBehaviour
     private float handIKWeight = 0f;
     private Transform head;
     private GameObject interactionTarget;
-    //private bool holdingInteractionTarget;
     private bool reaching;
 
     private CharacterController controller;
