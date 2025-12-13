@@ -36,37 +36,5 @@ public class NetworkStarter : MonoBehaviour
             showButtons = false;
             NetworkManager.Singleton.StartClient();
         }
-
-        //// Scale UI relative to screen size
-        //float buttonWidth = Screen.width * 0.25f;   // 25 percent of screen width
-        //float buttonHeight = Screen.height * 0.1f;  // 10 percent of screen height
-        //float spacing = buttonHeight * 0.25f;
-
-        //// Center position
-        //float x = (Screen.width - buttonWidth) / 2f;
-        //float y = (Screen.height - (buttonHeight * 2 + spacing)) / 2f;
-
-        //// Style: white button, black text
-        //GUIStyle style = new GUIStyle(GUI.skin.button);
-        //style.normal.textColor = Color.black;
-        //style.fontSize = Mathf.RoundToInt(Screen.height * 0.04f);
-
-        //// Set background color manually
-        //Color originalColor = GUI.color;
-        //GUI.color = Color.white;
-
-        //// Host button
-        //if (GUI.Button(new Rect(x, y, buttonWidth, buttonHeight), "Host", style))
-        //{
-        //    NetworkManager.Singleton.StartHost();
-        //}
-
-        //// Client button
-        //if (GUI.Button(new Rect(x, y + buttonHeight + spacing, buttonWidth, buttonHeight), "Client", style))
-        //{
-        //    NetworkManager.Singleton.StartClient();
-        //}
-
-        //GUI.color = originalColor;
     }
 }
